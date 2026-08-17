@@ -6,7 +6,7 @@ Software Developer focused on building reliable and scalable applications.
 
 I have experience working across backend and frontend technologies, with a particular interest in backend development, software architecture, and databases.
 
-During my time at Mareli, I contributed to database architecture and backend solutions, helping design and develop the systems that supported the application's core functionality.
+I contributed to database architecture and backend solutions in my last role, helping design and develop the systems that supported the application's core functionality.
 
 Interest:
 - Pokémon Enthusiast & Shiny Hunter ✨
